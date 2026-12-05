@@ -31,8 +31,7 @@ nav a:hover{color:var(--ouro)}
 .btn:hover{background:var(--ouro-escuro)}
 .btn-claro{background:transparent;color:var(--ouro);border:1px solid var(--ouro)}
 .btn-claro:hover{background:var(--rosado)}
-@media (prefers-color-scheme:dark){.btn{color:#1D1916}}
-
+@media (prefers-color-scheme:dark){.btn:not(.btn-claro){color:#1D1916}}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 62px);background:var(--rosado)}
 .hero img{height:100%;object-fit:cover;object-position:center top}
